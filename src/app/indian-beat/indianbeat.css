@@ -194,6 +194,57 @@
   }
 }
 
+  .product-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 25px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.7);
+  transition: transform 0.5s ease;
+  animation: dropBounce 1.5s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+/* Hover */
+.product-image img:hover {
+  transform: scale(1.05);
+}
+
+/* Tablet (600px–992px) */
+@media (max-width: 992px) {
+  .product-image img {
+    max-width: 80%;     /* slightly smaller */
+    margin-left: 20px;  /* soft push to the right */
+  }
+}
+
+/* Phone (under 600px) */
+@media (max-width: 600px) {
+  .product-image img {
+    max-width: 85%;     /* responsive size */
+    margin-left: 30px;  /* move image to the right */
+  }
+
+  .product-text {
+    font-size: 1.8rem;
+  }
+
+  .product-subtext {
+    font-size: 1rem;
+  }
+
+  .music-button {
+    width: 90%;
+    font-size: 1.1rem;
+  }
+
+  .info-boxes {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .info-box {
+    width: 100%;
+  }
+}
 
 /* Play Button - Centered */
 .music-button {

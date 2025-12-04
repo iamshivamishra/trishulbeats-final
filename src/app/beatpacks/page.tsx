@@ -7,24 +7,17 @@ import Footer from "../Footer";
 const BeatPack = () => {
   return (
     <>
-    <br />
-      {/* spacing */}
-      <div style={{ marginTop: "5rem" }} />
-
-      {/* Premium heading */}
-      <div className="premium-collection">
-        <span className="music-icon">🎵</span>
-        <span className="animated-text">Premium Beat Collection</span>
-      </div>
-      <br />
-
+     <br />
+     <br />
+     <br />
+     <br />
       {/* Wallpaper image */}
       <div className="wallpaper">
         <Link href="indian-beat">
           <Image
             src="/rajan.png"
             alt="Wallpaper"
-            width={800}
+            width={100}
             height={500}
             priority
           />
@@ -33,56 +26,12 @@ const BeatPack = () => {
 
       {/* Indian Beat heading */}
       <Link href="indian-beat">
-        <h1 className="fancy-heading">Indian Beat</h1>
+        <h1 className="fancy-heading" style={{ fontFamily: "Poppins, sans-serif" }}>
+  INDIAN BEAT
+</h1>
       </Link>
 
       {/* Features section */}
-      <section className="features-container">
-        <div className="feature-box">
-          <div className="feature-front">
-            <div className="feature-icon">5</div>
-            <p>Premium Beats</p>
-          </div>
-          <div className="feature-back">
-            <span className="feature-icon">🎚️</span>
-            <p>
-              <b>Pro. Quality</b>
-              <br />
-              High-quality 24-bit WAV files, professionally mixed and mastered.
-            </p>
-          </div>
-        </div>
-
-        <div className="feature-box">
-          <div className="feature-front">
-            <div className="feature-icon">🔓</div>
-            <p>Unlimited License</p>
-          </div>
-          <div className="feature-back">
-            <span className="feature-icon">🔓</span>
-            <p>
-              <b>Unlimited License</b>
-              <br />
-              Full commercial rights to upload anywhere and monetize.
-            </p>
-          </div>
-        </div>
-
-        <div className="feature-box">
-          <div className="feature-front">
-            <div className="feature-icon">⚡</div>
-            <p>Instant Download</p>
-          </div>
-          <div className="feature-back">
-            <span className="feature-icon">⚡</span>
-            <p>
-              <b>Instant Download</b>
-              <br />
-              Immediate access to all beats after successful payment.
-            </p>
-          </div>
-        </div>
-      </section>
 
       {/* License section */}
       <div className="license-background-container">
